@@ -29,5 +29,12 @@
     "typescript": "5.8.2",
     "vite": "^7.0.6",
     "wasp-config": "file:../../waspc/data/packages/wasp-config"
+  },
+  "overrides": {
+    "vitest": {
+      ".": "4.1.12",
+      "vite": "^7.0.6"
+    },
+    "@vitest/ui": "4.1.12"
   }
 }
